@@ -33,8 +33,13 @@ Exact URL and channel names may vary by release; check the
 
 ## Pages
 
-Detailed pages (release cadence, channel layout, signing
-rotation) will land as the surface grows. Start with the
+- **[Repository integrity](repository-integrity)** — the eight
+  checks `ci/check-repo.py` runs on every PR, how the indexes are
+  generated, and the three details in `release.yml` that are easy
+  to undo by accident.
+
+Further pages (release cadence, channel layout, signing rotation)
+will land as the surface grows. Start with the
 [in-repo README](https://github.com/noetl/apt/blob/main/README.md).
 
 ## Cross-references
